@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* design tokens */
+:root {
+  --brand-navy: #0b1b2b;
+  --brand-gold: #f5b301;
+  --brand-green: #16a34a;
+}
+* {
+  scroll-behavior: smooth;
+}
+.container {
+  max-width: 1700px;
+}
